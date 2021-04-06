@@ -30,6 +30,11 @@ Küçük bir örnek ile açıklamak gerekirse.
 Arama kutusuna "foxql" yazıp aratırsanız ilk olarak sinyal sunucusuna sorgu paketi iletilir. Sinyal sunucusu bunu tüm kullanıcılara broadcast eder.
 Daha sonra tüm kullanıcılar önceden belirlenmiş olan timeout süresince kendi veritabanların da "foxql" terimini arar.  Verilen süre içinde başarılı bir şekilde cevap üreten kullanıcılar ile webrtc bağlantısı başlatılır. Bu sayede ne kadar kullanıcı olursa olsun her zaman belirli sayıda kullanıcı ile bağlantı başlatılır.
 
+
+------------
+
+
+
 ### FoxToken (FQL)
 FoxQL ekosistemi içinde kullanılacak kripto para birimi. **Tron** ağı kullanılarak oluşturulmuştur.
 
