@@ -28,17 +28,19 @@ WebRTC çok hızlı ve ucuz bir teknoloji olmasına rağmen çok fazla bağlant�
 Küçük bir örnek ile açıklamak gerekirse.
 
 Arama kutusuna "foxql" yazıp aratırsanız ilk olarak sinyal sunucusuna sorgu paketi iletilir. Sinyal sunucusu bunu tüm kullanıcılara broadcast eder.
-Daha sonra tüm kullanıcılar önceden belirlenmiş olan timeout süresince kendi veritabanların da "foxql" terimini arar. 
+Daha sonra tüm kullanıcılar önceden belirlenmiş olan timeout süresince kendi veritabanların da "foxql" terimini arar.  Verilen süre içinde başarılı bir şekilde cevap üreten kullanıcılar ile webrtc bağlantısı başlatılır. Bu sayede ne kadar kullanıcı olursa olsun her zaman belirli sayıda kullanıcı ile bağlantı başlatılır.
 
-Verilen süre içinde başarılı bir şekilde cevap üreten kullanıcılar ile webrtc bağlantısı başlatılır. Bu sayede ne kadar kullanıcı olursa olsun her zaman belirli sayıda kullanıcı ile bağlantı başlatılır.
+### FoxToken (FQL)
+FoxQL ekosistemi içinde kullanılacak kripto para birimi. **Tron** ağı kullanılarak oluşturulmuştur.
+
+#### Kullanım alanı?
+İlk etapta kullanıcıları ağ üzerinde tutmaya teşvik etmek ve ağ üzerinde bulunan verilerin güvenilirliğini sağlamak için kullanılacak. **FoxQL** rastgele belirlediği saatlerde her gün bir kez token dağıtımı gerçekleştirecek.
 
 ### Yol haritası
 Daha sonra açıklanacak.
 
 
-
-
-#### Ekip
+### Ekip
 
 | İsim  | Hakkında  | Bağlantılar |
 | ------------ | ------------ | ----- |
