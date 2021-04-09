@@ -5,7 +5,7 @@ V0.1 – Work in Progress
 
 ### Summary
 
-**FoxQL** is a new decentralized data sharing method. **FoxQL** aims to prevent the intercommunicate challenges which occurs because of the compexity of the wireless applications’ usage and setups concurrently aims to prevent those issues at zero cost. **WebRTC** is used as a infrastructure. FoxQL is not a **blockchain ** network.
+**FoxQL** is a new decentralized data sharing method. **FoxQL** aims to prevent the intercommunicate challenges which occurs because of the compexity of the wireless applications’ usage and setups concurrently aims to prevent those issues at zero cost. **WebRTC** is used as a infrastructure. FoxQL is not a **blockchain** network.
 
 FoxQL is convenient to data retention and data processing. It tries to understand how many different nodes come from different nodes in the result pool where the data is located. **foxql.com** is developed transparently to determine for what purposes the system can be generally used and to prove the scability of the system. Our goal is to ensure the web applications be able to come to life quickly and cheaply. 
 
@@ -17,7 +17,7 @@ FoxQL is convenient to data retention and data processing. It tries to understan
 Social media used to be the bastion of freedom. We didn't have to think too much while sharing something. Today, sharing our thoughts barely may be the reason for being sued. foxql.com is mainly focuses on solving this problem. In doing so, we get to the bottom of the problem and deal with the issue of anonymity in a different way. In addition, while solving the problem, we aim to try new approaches and bring them to the sector.
 
 ### How Does It Work?
-There's a little bit of WebRTC, a little bit of WebSocket, behind the work. A **Google **technology which would be normally used for webrtc audio and video transmission.
+There's a little bit of WebRTC, a little bit of WebSocket, behind the work. A **Google**technology which would be normally used for webrtc audio and video transmission.
 
 We chose this technology choice in order to reach the last user easily. Because there is no need for any installation. Just an up-to-date internet browser! In addition, we do not save data on where and by whom the content is shared, this solves the problem from the root by making the content anonymous. In addition, the foxql ecosystem is voluntarily left open to any cross-fertilise intervention on the basis of content. You don't need to get scared of this sentence because it was the best way to take full responsibility for the users' posts.
 
