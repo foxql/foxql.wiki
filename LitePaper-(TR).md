@@ -35,7 +35,7 @@ Daha sonra tüm kullanıcılar önceden belirlenmiş olan timeout süresince ken
 
 
 
-### FoxToken (FQL)
+### FoxQLToken (FQL)
 FoxQL ekosistemi içinde kullanılacak kripto para birimi. **Tron** ağı kullanılarak oluşturulmuştur.
 
 #### Kullanım alanı?
