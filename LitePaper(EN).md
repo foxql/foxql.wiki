@@ -5,7 +5,7 @@ V0.1 – Work in Progress
 
 ### Summary
 
-**FoxQL **is a new decentralized data sharing method. **FoxQL **aims to prevent the intercommunicate challenges which occurs because of the compexity of the wireless applications’ usage and setups concurrently aims to prevent those issues at zero cost. **WebRTC ** is used as a infrastructure. FoxQL is not a **blockchain ** network.
+**FoxQL** is a new decentralized data sharing method. **FoxQL **aims to prevent the intercommunicate challenges which occurs because of the compexity of the wireless applications’ usage and setups concurrently aims to prevent those issues at zero cost. **WebRTC** is used as a infrastructure. FoxQL is not a **blockchain ** network.
 
 FoxQL is convenient to data retention and data processing. It tries to understand how many different nodes come from different nodes in the result pool where the data is located. **foxql.com** is developed transparently to determine for what purposes the system can be generally used and to prove the scability of the system. Our goal is to ensure the web applications be able to come to life quickly and cheaply. 
 
